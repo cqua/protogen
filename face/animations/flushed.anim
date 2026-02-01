@@ -1,0 +1,10 @@
+{
+   "name" : "FLUSHED",
+   "chord_id" : 7,
+   "loop_start" : 0,
+   "frames" : [
+      {
+         "img" : "flushed.png"
+      }
+   ]
+}

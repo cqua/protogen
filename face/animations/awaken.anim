@@ -1,0 +1,47 @@
+{
+   "name" : "AWAKEN",
+   "chord_id" : 0,
+   "loop_start" : 10,
+   "frames" : [
+      {
+         "img" : "asleep00.png",
+         "duration" : 3000
+      },{
+         "img" : "asleep01.png",
+         "duration" : 120
+      },{
+         "img" : "default03.png",
+         "duration" : 120
+      },{
+         "img" : "default01.png",
+         "duration" : 60
+      },{
+         "img" : "default00.png",
+         "duration" : 120
+      },{
+         "img" : "default02.png",
+         "duration" : 60
+      },{
+         "img" : "default01.png",
+         "duration" : 60
+      },{
+         "img" : "default00.png",
+         "duration" : 120
+      },{
+         "img" : "default02.png",
+         "duration" : 60
+      },{
+         "img" : "default03.png",
+         "duration" : 6000
+      },{
+         "img" : "default01.png",
+         "duration" : 60
+      },{
+         "img" : "default00.png",
+         "duration" : 120
+      },{
+         "img" : "default02.png",
+         "duration" : 60
+      }
+   ]
+}

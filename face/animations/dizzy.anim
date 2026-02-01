@@ -1,0 +1,20 @@
+{
+   "name" : "DIZZY",
+   "chord_id" : 5,
+   "loop_start" : 0,
+   "frames" : [
+      {
+         "img" : "dizzy00.png",
+         "duration" : 120
+      },{
+         "img" : "dizzy01.png",
+         "duration" : 120
+      },{
+         "img" : "dizzy02.png",
+         "duration" : 120
+      },{
+         "img" : "dizzy03.png",
+         "duration" : 120
+      }
+   ]
+}

@@ -1,0 +1,19 @@
+{
+   "name" : "HAPPY",
+   "chord_id" : 4,
+   "loop_start" : 3,
+   "frames" : [
+      {
+         "img" : "default03.png",
+         "duration" : 60
+      },{
+         "img" : "default02.png",
+         "duration" : 60
+      },{
+         "img" : "default01.png",
+         "duration" : 60
+      },{
+         "img" : "happy.png"
+      }
+   ]
+}

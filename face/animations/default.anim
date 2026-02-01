@@ -1,0 +1,26 @@
+{
+   "name" : "DEFAULT",
+   "chord_id" : 1,
+   "loop_start" : 2,
+   "frames" : [
+      {
+         "img" : "default00.png",
+         "duration" : 120
+      },{
+         "img" : "default02.png",
+         "duration" : 60
+      },{
+         "img" : "default03.png",
+         "duration" : 6000
+      },{
+         "img" : "default01.png",
+         "duration" : 60
+      },{
+         "img" : "default00.png",
+         "duration" : 120
+      },{
+         "img" : "default02.png",
+         "duration" : 60
+      }
+   ]
+}
